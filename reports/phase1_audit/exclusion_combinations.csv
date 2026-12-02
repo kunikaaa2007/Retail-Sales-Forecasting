@@ -1,0 +1,13 @@
+ReasonCombination,count
+cancellation|invalid_quantity,8668
+exact_duplicate,5221
+non_merchandise_code,2374
+invalid_quantity|invalid_price,1324
+invalid_price,1156
+cancellation|invalid_quantity|non_merchandise_code,583
+exact_duplicate|cancellation|invalid_quantity,36
+invalid_price|non_merchandise_code,20
+invalid_quantity|invalid_price|non_merchandise_code,12
+exact_duplicate|invalid_price,5
+exact_duplicate|non_merchandise_code,5
+exact_duplicate|cancellation|invalid_quantity|non_merchandise_code,1

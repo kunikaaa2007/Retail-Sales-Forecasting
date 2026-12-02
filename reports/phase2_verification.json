@@ -1,0 +1,53 @@
+{
+  "phase1_recheck": {
+    "raw_rows": 541909,
+    "cleaned_rows": 522504,
+    "excluded_rows": 19405,
+    "units": 5561280,
+    "unknown_days": 69,
+    "raw_hash": "matches original manifest",
+    "phase1_functions": "cleaning and aggregation reproduce saved files"
+  },
+  "phase1_files_unchanged": 37,
+  "feature_and_split_checks": [
+    "future and current target perturbation leaves earlier/current features unchanged",
+    "Lag7 matches calendar-day shift including gaps",
+    "rolling mean is shifted before aggregation",
+    "disjoint ordered splits cover reliable calendar",
+    "forbidden contemporaneous predictors absent"
+  ],
+  "recursive_checks": "next-step Lag1 equals previous prediction, never future actual",
+  "imputer_checks": "medians match each fitting period only",
+  "reloaded_models_prediction_equivalence": [
+    "Naive",
+    "Seasonal Naive",
+    "Linear Regression",
+    "Decision Tree",
+    "Random Forest",
+    "XGBoost",
+    "SARIMA",
+    "best_model_final"
+  ],
+  "prediction_checks": "finite, nonnegative, seven-day blocks, same observation mask, cutoff precedes origin",
+  "figures": [
+    "phase2_01_periods.png",
+    "phase2_02_actual_vs_predicted.png",
+    "phase2_03_model_comparison.png",
+    "phase2_04_error_distribution.png",
+    "phase2_05_residual_analysis.png",
+    "phase2_06_feature_importance.png",
+    "phase2_07_horizon_performance.png",
+    "phase2_08_best_model_test.png",
+    "phase2_09_future_forecast.png"
+  ],
+  "failures": [],
+  "elapsed_seconds": 46.93866349989548,
+  "versions": {
+    "pandas": "2.3.3",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "statsmodels": "0.14.6",
+    "joblib": "1.6.0"
+  }
+}

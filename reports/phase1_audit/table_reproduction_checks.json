@@ -1,0 +1,34 @@
+[
+  {
+    "table": "reports\\tables\\cleaned_descriptive_statistics.csv",
+    "matches_isolated_reexecution": true
+  },
+  {
+    "table": "reports\\tables\\column_comparison.csv",
+    "matches_isolated_reexecution": true
+  },
+  {
+    "table": "reports\\tables\\product_description_conflicts.csv",
+    "matches_isolated_reexecution": true
+  },
+  {
+    "table": "reports\\tables\\raw_descriptive_statistics.csv",
+    "matches_isolated_reexecution": true
+  },
+  {
+    "table": "reports\\tables\\raw_first_five.csv",
+    "matches_isolated_reexecution": true
+  },
+  {
+    "table": "reports\\tables\\raw_last_five.csv",
+    "matches_isolated_reexecution": true
+  },
+  {
+    "table": "reports\\tables\\top_products.csv",
+    "matches_isolated_reexecution": true
+  },
+  {
+    "table": "reports\\tables\\weekday_summary.csv",
+    "matches_isolated_reexecution": true
+  }
+]

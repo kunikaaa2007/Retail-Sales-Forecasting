@@ -1,0 +1,22 @@
+Additional descriptive tables (full history; no predictive claims).
+
+Top product by eligible units: 23843 (80995).
+
+Observed daily quantity by weekday (Monday=0):
+           count          mean   median
+DayOfWeek                              
+0             47  18488.510638  15532.0
+1             52  21346.192308  16516.5
+2             53  19295.641509  17662.0
+3             53  22742.754717  19883.0
+4             50  17784.820000  15251.0
+5              0           NaN      NaN
+6             50   9300.840000   8096.5
+
+Pearson correlations:
+              Quantity  UnitPrice  SalesRevenue
+Quantity      1.000000  -0.022145      0.915616
+UnitPrice    -0.022145   1.000000      0.061321
+SalesRevenue  0.915616   0.061321      1.000000
+
+Missing descriptions fell to zero through business-rule exclusions, not imputation. Missing customer IDs are deliberately retained.

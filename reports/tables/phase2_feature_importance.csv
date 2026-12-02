@@ -1,0 +1,79 @@
+Model,Feature,Importance
+Decision Tree,DayOfWeek,0.0
+Decision Tree,DayOfMonth,0.13763137030649292
+Decision Tree,Month,0.11248199079414485
+Decision Tree,Year,0.0
+Decision Tree,WeekOfYear,0.026767351787927062
+Decision Tree,Quarter,0.0
+Decision Tree,Weekend,0.0
+Decision Tree,Lag1,0.0
+Decision Tree,Lag7,0.43754131706784677
+Decision Tree,Lag14,0.0
+Decision Tree,Lag28,0.0
+Decision Tree,RollingMean7,0.0
+Decision Tree,RollingMean14,0.0
+Decision Tree,RollingMean28,0.0
+Decision Tree,RollingStd7,0.0
+Decision Tree,RollingStd14,0.0
+Decision Tree,RollingStd28,0.0
+Decision Tree,ObservedCount7,0.0
+Decision Tree,ObservedCount14,0.0
+Decision Tree,ObservedCount28,0.0
+Decision Tree,missingindicator_Lag1,0.2855779700435885
+Decision Tree,missingindicator_Lag7,0.0
+Decision Tree,missingindicator_Lag14,0.0
+Decision Tree,missingindicator_Lag28,0.0
+Decision Tree,missingindicator_RollingMean7,0.0
+Decision Tree,missingindicator_RollingStd7,0.0
+Random Forest,DayOfWeek,0.06990553003376793
+Random Forest,DayOfMonth,0.04745280094355591
+Random Forest,Month,0.02009154307411669
+Random Forest,Year,0.0
+Random Forest,WeekOfYear,0.11725819042665245
+Random Forest,Quarter,1.656827857435281e-05
+Random Forest,Weekend,0.027919578909424835
+Random Forest,Lag1,0.014795174767931994
+Random Forest,Lag7,0.30979144500996697
+Random Forest,Lag14,0.04306943546616055
+Random Forest,Lag28,0.05093541959123083
+Random Forest,RollingMean7,0.03618738429652683
+Random Forest,RollingMean14,0.010087139046406244
+Random Forest,RollingMean28,0.008949610311791662
+Random Forest,RollingStd7,0.020192980083608626
+Random Forest,RollingStd14,0.03276697400196753
+Random Forest,RollingStd28,0.04048134386376898
+Random Forest,ObservedCount7,0.0009365999137073362
+Random Forest,ObservedCount14,0.00414167623806968
+Random Forest,ObservedCount28,0.004425706213422135
+Random Forest,missingindicator_Lag1,0.1405948995293486
+Random Forest,missingindicator_Lag7,0.0
+Random Forest,missingindicator_Lag14,0.0
+Random Forest,missingindicator_Lag28,0.0
+Random Forest,missingindicator_RollingMean7,0.0
+Random Forest,missingindicator_RollingStd7,0.0
+XGBoost,DayOfWeek,0.11702529340982437
+XGBoost,DayOfMonth,0.05529934540390968
+XGBoost,Month,0.0758461058139801
+XGBoost,Year,0.0
+XGBoost,WeekOfYear,0.04706249386072159
+XGBoost,Quarter,0.0
+XGBoost,Weekend,0.0
+XGBoost,Lag1,0.04899991303682327
+XGBoost,Lag7,0.1418885588645935
+XGBoost,Lag14,0.05007229000329971
+XGBoost,Lag28,0.04206884652376175
+XGBoost,RollingMean7,0.03628547489643097
+XGBoost,RollingMean14,0.04502961039543152
+XGBoost,RollingMean28,0.0
+XGBoost,RollingStd7,0.0551145002245903
+XGBoost,RollingStd14,0.029486918821930885
+XGBoost,RollingStd28,0.04416504502296448
+XGBoost,ObservedCount7,0.008554641157388687
+XGBoost,ObservedCount14,0.018969153985381126
+XGBoost,ObservedCount28,0.03823736310005188
+XGBoost,missingindicator_Lag1,0.14589445292949677
+XGBoost,missingindicator_Lag7,0.0
+XGBoost,missingindicator_Lag14,0.0
+XGBoost,missingindicator_Lag28,0.0
+XGBoost,missingindicator_RollingMean7,0.0
+XGBoost,missingindicator_RollingStd7,0.0

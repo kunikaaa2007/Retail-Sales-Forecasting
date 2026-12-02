@@ -1,0 +1,9 @@
+Column,OriginalType,CleanedType,MissingOriginal,MissingCleaned,MissingOriginalPercent,MissingCleanedPercent
+InvoiceNo,object,string,0,0,0.0,0.0
+StockCode,object,string,0,0,0.0,0.0
+Description,object,string,1454,0,0.2683107311375157,0.0
+Quantity,int64,int64,0,0,0.0,0.0
+InvoiceDate,datetime64[ns],datetime64[ns],0,0,0.0,0.0
+UnitPrice,float64,float64,0,0,0.0,0.0
+CustomerID,float64,string,135080,131354,24.926694334288598,25.139329076906584
+Country,object,string,0,0,0.0,0.0

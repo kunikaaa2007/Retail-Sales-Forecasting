@@ -1,0 +1,9 @@
+,raw_missing,clean_missing,raw_dtype,clean_dtype
+InvoiceNo,0,0,object,string
+StockCode,0,0,object,string
+Description,1454,0,object,string
+Quantity,0,0,int64,int64
+InvoiceDate,0,0,datetime64[ns],datetime64[ns]
+UnitPrice,0,0,float64,float64
+CustomerID,135080,131354,float64,string
+Country,0,0,object,string

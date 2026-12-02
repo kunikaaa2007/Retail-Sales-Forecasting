@@ -1,0 +1,4 @@
+Split,Start,End,CalendarDays,ObservedTargets,UnknownTargets,ObservedAfterWarmup
+train,2010-12-02,2011-08-18,260,208,52,189
+validation,2011-08-19,2011-10-13,56,47,9,47
+test,2011-10-14,2011-12-08,56,48,8,48

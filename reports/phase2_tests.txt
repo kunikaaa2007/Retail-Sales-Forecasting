@@ -1,0 +1,11 @@
+test_causal_features_and_calendar_gaps (test_phase2.ForecastingChecks.test_causal_features_and_calendar_gaps) ... ok
+test_future_reloaded_predictions_and_unknown_accuracy (test_phase2.ForecastingChecks.test_future_reloaded_predictions_and_unknown_accuracy) ... ok
+test_metrics_and_common_scoring_dates (test_phase2.ForecastingChecks.test_metrics_and_common_scoring_dates) ... ok
+test_missing_targets_not_zero_and_ordered_splits (test_phase2.ForecastingChecks.test_missing_targets_not_zero_and_ordered_splits) ... ok
+test_phase1_integrity (test_phase2.ForecastingChecks.test_phase1_integrity) ... ok
+test_saved_models_and_training_only_imputation (test_phase2.ForecastingChecks.test_saved_models_and_training_only_imputation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.804s
+
+OK

@@ -1,0 +1,4 @@
+Column,LowerFence,UpperFence,FlaggedRetained,Maximum,RemovedByOutlierRule
+Quantity,-15.5,28.5,26815,80995.0,0
+UnitPrice,-3.0700000000000003,8.45,35744,649.5,0
+SalesRevenue,-16.800000000000004,38.400000000000006,41118,168469.6,0

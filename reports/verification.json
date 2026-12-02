@@ -1,0 +1,7 @@
+{
+  "01_data_understanding.ipynb": "executed successfully; no error outputs",
+  "02_data_preprocessing.ipynb": "executed successfully; no error outputs",
+  "03_exploratory_data_analysis.ipynb": "executed successfully; no error outputs",
+  "python": "3.12.13 (main, Apr 14 2026, 14:31:26) [MSC v.1944 64 bit (AMD64)]",
+  "pipeline": "passed: partition, provenance, chronology, business rules, aggregation and CSV reload"
+}

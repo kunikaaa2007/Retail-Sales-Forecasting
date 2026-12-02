@@ -1,0 +1,10 @@
+Measure,Original,Cleaned
+Rows,541909,522504
+Columns,8,11
+Total missing cells in original eight columns,136534,131354
+Exact duplicate excess rows (original eight columns),5268,0
+"Excluded rows, union of rules",0,19405
+Rows retained (%),100.0,96.41914048299623
+Line target before aggregation,"Quantity (signed, includes returns/adjustments)",Quantity (positive paid merchandise)
+Final daily target,Not yet aggregated,SalesQuantity: sum of eligible Quantity by SalesDate
+Processed columns,"InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID, Country","SourceRow, InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID, Country, SalesRevenue, SalesDate"

@@ -1,0 +1,97 @@
+{
+  "raw": {
+    "rows": 541909,
+    "columns": 8,
+    "dtypes": {
+      "InvoiceNo": "object",
+      "StockCode": "object",
+      "Description": "object",
+      "Quantity": "int64",
+      "InvoiceDate": "datetime64[ns]",
+      "UnitPrice": "float64",
+      "CustomerID": "float64",
+      "Country": "object"
+    },
+    "missing": {
+      "InvoiceNo": 0,
+      "StockCode": 0,
+      "Description": 1454,
+      "Quantity": 0,
+      "InvoiceDate": 0,
+      "UnitPrice": 0,
+      "CustomerID": 135080,
+      "Country": 0
+    },
+    "exact_duplicate_rows": 5268
+  },
+  "cleaned": {
+    "rows": 522504,
+    "columns": 11,
+    "dtypes": {
+      "SourceRow": "int64",
+      "InvoiceNo": "string",
+      "StockCode": "string",
+      "Description": "string",
+      "Quantity": "int64",
+      "InvoiceDate": "datetime64[ns]",
+      "UnitPrice": "float64",
+      "CustomerID": "string",
+      "Country": "string",
+      "SalesRevenue": "float64",
+      "SalesDate": "datetime64[ns]"
+    },
+    "missing": {
+      "SourceRow": 0,
+      "InvoiceNo": 0,
+      "StockCode": 0,
+      "Description": 0,
+      "Quantity": 0,
+      "InvoiceDate": 0,
+      "UnitPrice": 0,
+      "CustomerID": 131354,
+      "Country": 0,
+      "SalesRevenue": 0,
+      "SalesDate": 0
+    },
+    "exact_duplicate_rows": 0
+  },
+  "excluded_rows": 19405,
+  "overlapping_exclusion_flags": {
+    "exact_duplicate": 5268,
+    "invalid_date_or_key": 0,
+    "cancellation": 9288,
+    "invalid_quantity": 10624,
+    "invalid_price": 2517,
+    "non_merchandise_code": 2995
+  },
+  "outliers_retained": {
+    "Quantity": {
+      "lower_fence": -15.5,
+      "upper_fence": 28.5,
+      "flagged_rows": 26815,
+      "maximum": 80995.0
+    },
+    "UnitPrice": {
+      "lower_fence": -3.0700000000000003,
+      "upper_fence": 8.45,
+      "flagged_rows": 35744,
+      "maximum": 649.5
+    },
+    "SalesRevenue": {
+      "lower_fence": -16.800000000000004,
+      "upper_fence": 38.400000000000006,
+      "flagged_rows": 41118,
+      "maximum": 168469.6
+    }
+  },
+  "date_start": "2010-12-01 08:26:00",
+  "date_end": "2011-12-09 12:50:00",
+  "sales_quantity": 5561280,
+  "sales_revenue_gbp": 10246820.87,
+  "calendar_days": 374,
+  "days_without_raw_records": 69,
+  "days_without_eligible_sales": 69,
+  "product_description_conflicts": 217,
+  "checks": "passed: partition, provenance, chronology, business rules, aggregation and CSV reload",
+  "figure_count": 9
+}

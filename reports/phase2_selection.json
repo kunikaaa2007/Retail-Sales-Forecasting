@@ -1,0 +1,38 @@
+{
+  "selection_metric": "validation MAE",
+  "best_model": "Random Forest",
+  "chosen_parameters": {
+    "Naive": {},
+    "Seasonal Naive": {},
+    "Linear Regression": {},
+    "Decision Tree": {
+      "max_depth": 3,
+      "min_samples_leaf": 8
+    },
+    "Random Forest": {
+      "max_depth": 4,
+      "min_samples_leaf": 5
+    },
+    "XGBoost": {
+      "max_depth": 2,
+      "n_estimators": 80
+    },
+    "SARIMA": {
+      "order": [
+        1,
+        1,
+        0
+      ],
+      "seasonal_order": [
+        0,
+        1,
+        1,
+        7
+      ]
+    }
+  },
+  "test_used_for_selection": false,
+  "strategy": "recursive seven calendar days; weekly rolling origins",
+  "seed": 42,
+  "cutoff": "2011-12-08"
+}

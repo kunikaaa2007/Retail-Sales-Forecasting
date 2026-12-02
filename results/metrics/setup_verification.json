@@ -1,0 +1,29 @@
+{
+  "phase": 1,
+  "status": "passed",
+  "python": "3.12.13",
+  "executable": "C:\\Users\\LENOVO\\OneDrive\\Desktop\\DMDW\\Retail-Sales-Forecasting\\.venv\\Scripts\\python.exe",
+  "package_versions": {
+    "pandas": "2.3.3",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.14.6",
+    "xgboost": "3.4.1",
+    "jupyter": "1.1.1",
+    "joblib": "1.6.0",
+    "ipykernel": "7.4.0",
+    "nbclient": "0.10.4"
+  },
+  "executed_notebooks": [
+    "01_data_understanding.ipynb",
+    "02_data_preprocessing.ipynb",
+    "03_exploratory_data_analysis.ipynb",
+    "04_feature_engineering.ipynb",
+    "05_model_implementation.ipynb",
+    "06_model_evaluation.ipynb",
+    "07_sales_forecasting.ipynb"
+  ],
+  "scope": "Setup cells only; dataset and analytical phases are pending."
+}

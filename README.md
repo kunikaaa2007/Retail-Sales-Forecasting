@@ -1,6 +1,6 @@
 ﻿# Retail Sales Forecasting Using Data Mining Techniques
 
-Academic Data Mining and Data Warehousing case study. Phase 1 covers dataset collection, understanding, EDA, preprocessing and validation. Phase 2 implements causal features, seven-day forecasting, model training and chronological evaluation. Phase 3 requires approval.
+Academic Data Mining and Data Warehousing case study. Phase 1 covers dataset collection, understanding, EDA, preprocessing and validation. Phase 2 implements causal features, seven-day forecasting, model training and chronological evaluation. Phase 3 completes an evidence-gap review of the trading calendar, source coverage, and cancellation-to-sale linkage; operational readiness requires further analysis.
 
 ## Dataset
 
